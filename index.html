@@ -1,0 +1,363 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Vijaya Shanthi V - Data Analyst Portfolio showcasing projects in SQL, Python, Excel and Power BI.">
+
+    <title>Vijaya Shanthi V | Data Analyst Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="#home" class="logo">Vijaya Shanthi</a>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <button id="theme-toggle" aria-label="Toggle theme" type="button">🌙</button>
+    </nav>
+</header>
+
+<main>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+            <p class="hero-greeting">HI, I'M</p>
+
+            <h1>Vijaya Shanthi V</h1>
+
+            <h2>Data Analyst</h2>
+
+            <p class="hero-description">
+                Data Analyst skilled in SQL, Python (Pandas, NumPy,
+                Matplotlib, Seaborn), Power BI, and Excel. Analyzed
+                289K+ records across projects and identified $100K
+                in losses from high discount transactions and 45.3%
+                electronic check churn. Seeking to apply these skills
+                to solve business challenges and support data-driven
+                decision-making for your organization.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn">Explore My Projects</a>
+
+                <a href="assets/resume.pdf"
+                   class="btn btn-outline"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View Resume
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img src="images/profile.jpg" alt="Vijaya Shanthi V">
+        </div>
+
+    </section>
+
+
+    <!-- STATS SECTION -->
+    <section class="stats">
+
+        <div class="stat-card">
+            <h2>289K+</h2>
+            <p>Records Analyzed</p>
+        </div>
+
+        <div class="stat-card">
+            <h2>03</h2>
+            <p>Personal Projects</p>
+        </div>
+
+        <div class="stat-card">
+            <h2>04</h2>
+            <p>Core Tools</p>
+        </div>
+
+        <div class="stat-card">
+            <h2>8.45</h2>
+            <p>CGPA</p>
+        </div>
+
+    </section>
+
+
+    <!-- SKILLS SECTION -->
+    <section class="section" id="skills">
+
+        <div class="section-heading">
+            <p>WHAT I WORK WITH</p>
+            <h2>Technical Skills</h2>
+        </div>
+
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <span>🗄️</span>
+                <h3>SQL</h3>
+                <p>MySQL</p>
+            </div>
+
+            <div class="skill-card">
+                <span>📊</span>
+                <h3>Excel</h3>
+                <p>VLOOKUP, XLOOKUP, PivotTables, PivotCharts</p>
+            </div>
+
+            <div class="skill-card">
+                <span>📈</span>
+                <h3>Power BI</h3>
+                <p>Interactive Dashboards, Data Visualization</p>
+            </div>
+
+            <div class="skill-card">
+                <span>🐍</span>
+                <h3>Python</h3>
+                <p>Pandas, NumPy, Matplotlib, Seaborn</p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- PROJECTS SECTION -->
+    <section class="section" id="projects">
+
+        <div class="section-heading">
+            <p>MY WORK</p>
+            <h2>Featured Projects</h2>
+        </div>
+
+        <div class="project-filters">
+            <button class="filter-btn active" data-filter="all" type="button">All</button>
+            <button class="filter-btn" data-filter="sql" type="button">SQL</button>
+            <button class="filter-btn" data-filter="python" type="button">Python</button>
+            <button class="filter-btn" data-filter="excel" type="button">Excel</button>
+            <button class="filter-btn" data-filter="powerbi" type="button">Power BI</button>
+        </div>
+
+        <div class="projects-grid">
+
+            <!-- CUSTOMER CHURN PROJECT -->
+            <div class="project-card" data-category="sql python powerbi">
+
+                <div class="project-icon">👥</div>
+
+                <h3>Customer Churn Risk &amp; Retention Analysis</h3>
+
+                <p class="project-type">Personal Project | Oct 2026</p>
+
+                <p>
+                    Analyzed 7,043 customer records to identify churn
+                    patterns across contract types, payment methods,
+                    and customer segments.
+                </p>
+
+                <p class="project-tools">
+                    MySQL · Python · Power BI
+                </p>
+
+                <a href="projects/customer-churn.html" class="project-link">
+                    View Project →
+                </a>
+            </div>
+
+
+            <!-- RETAIL PROJECT -->
+            <div class="project-card" data-category="excel">
+
+                <div class="project-icon">💰</div>
+
+                <h3>Retail Discount &amp; Profitability Analysis</h3>
+
+                <p class="project-type">Personal Project | Nov 2026</p>
+
+                <p>
+                    Analyzed 10,194 order records to evaluate how
+                    discount levels, product sub-categories, and
+                    regions affected profitability.
+                </p>
+
+                <p class="project-tools">
+                    Microsoft Excel · VLOOKUP · PivotTables
+                </p>
+
+                <a href="projects/retail-analysis.html" class="project-link">
+                    View Project →
+                </a>
+            </div>
+
+
+            <!-- ELECTRIC VEHICLE PROJECT -->
+            <div class="project-card" data-category="python">
+
+                <div class="project-icon">🚗</div>
+
+                <h3>Electric Vehicle Registration Analysis</h3>
+
+                <p class="project-type">Personal Project | Sep 2026</p>
+
+                <p>
+                    Explored 289,564 EV registration records to identify
+                    leading vehicle manufacturers, models, and regions.
+                </p>
+
+                <p class="project-tools">
+                    Python · Pandas · Matplotlib · Seaborn
+                </p>
+
+                <a href="projects/ev-analysis.html" class="project-link">
+                    View Project →
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- EDUCATION, CERTIFICATION & ACHIEVEMENT -->
+    <section class="section" id="education">
+
+        <div class="section-heading">
+            <p>MY BACKGROUND</p>
+            <h2>Education, Certifications &amp; Achievements</h2>
+        </div>
+
+        <div class="education-grid">
+
+            <!-- EDUCATION -->
+            <div class="education-card">
+
+                <span>🎓</span>
+
+                <h3>B.Tech – Computer Science and Engineering</h3>
+
+                <p>Christ Institute of Technology</p>
+
+                <p>Pondicherry University | 2022–2026</p>
+
+                <h4>CGPA: 8.45/10</h4>
+
+            </div>
+
+
+            <!-- CERTIFICATION -->
+            <div class="education-card">
+
+                <span>📜</span>
+
+                <h3>Data Analysis Course</h3>
+
+                <p>GROWAI</p>
+
+                <p>October 2026</p>
+
+                <a href="assets/certificates/growai-data-analysis.pdf"
+                   class="certificate-link"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View Certificate →
+                </a>
+
+            </div>
+
+
+            <!-- ACHIEVEMENT -->
+            <div class="education-card">
+
+                <span>🏆</span>
+
+                <h3>Academic Achievement</h3>
+
+                <p>
+                    First Place in Final Year B.Tech CSE
+                    (2025–2026) for highest academic performance.
+                </p>
+
+                <a href="assets/certificates/academic-achievement.pdf"
+                   class="certificate-link"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View Certificate →
+                </a>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section class="section contact-section" id="contact">
+
+        <div class="section-heading">
+            <p>LET'S CONNECT</p>
+            <h2>Get In Touch</h2>
+        </div>
+
+        <p class="contact-description">
+            Currently seeking an entry-level Data Analyst opportunity
+            to contribute through data cleaning, SQL-based analysis,
+            Excel reporting, Python (Pandas, NumPy, Matplotlib, and
+            Seaborn), and interactive Power BI dashboards, helping
+            organizations turn data into actionable business insights.
+        </p>
+
+        <div class="contact-details">
+
+            <a href="mailto:vvijayashanthi45@gmail.com">
+                ✉️ vvijayashanthi45@gmail.com
+            </a>
+
+            <a href="tel:9751871774">
+                📞 9751871774
+            </a>
+
+            <a href="https://github.com/vijayashanthi-v45"
+               target="_blank"
+               rel="noopener noreferrer">
+                💻 GitHub Profile
+            </a>
+
+            <a href="https://www.linkedin.com/in/vijaya-shanthi/"
+               target="_blank"
+               rel="noopener noreferrer">
+                🔗 LinkedIn Profile
+            </a>
+
+            <p>📍 Puducherry, India</p>
+
+        </div>
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Vijaya Shanthi V | Data Analyst Portfolio</p>
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

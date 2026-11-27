@@ -1,0 +1,349 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electric Vehicle Registration Analysis | Vijaya Shanthi</title>
+    <link rel="stylesheet" href="../project-style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <nav class="project-nav">
+        <a href="../index.html" class="project-logo">Vijaya Shanthi</a>
+        <a href="../index.html#projects" class="back-link">← Back to Portfolio</a>
+    </nav>
+
+    <!-- PROJECT HEADER -->
+    <header class="project-hero">
+        <span class="project-label">PERSONAL PROJECT</span>
+
+        <h1>Electric Vehicle Registration Analysis</h1>
+
+        <p class="project-subtitle">
+            Exploring EV registration patterns across manufacturers,
+            models, locations, and vehicle characteristics using Python.
+        </p>
+
+        <div class="project-meta">
+            <span>Python</span>
+            <span>Pandas</span>
+            <span>NumPy</span>
+            <span>Matplotlib</span>
+            <span>Seaborn</span>
+            <span>September 2026</span>
+        </div>
+    </header>
+
+    <main class="project-container">
+
+        <!-- 01. PROJECT OVERVIEW -->
+        <section class="project-section">
+            <h2>Project Overview</h2>
+
+            <p>
+                Analyzed 289,564 electric vehicle registration records using
+                Python to explore manufacturer and model distribution,
+                geographic patterns, electric range, and CAFV eligibility.
+                The analysis uses data cleaning, exploratory analysis,
+                and visualizations to summarize key registration trends.
+            </p>
+        </section>
+
+        <!-- 02. BUSINESS PROBLEM -->
+        <section class="project-section">
+            <h2>Business Problem</h2>
+
+            <p>
+                Which manufacturers and models have the highest registration
+                counts, where are EV registrations concentrated, and what
+                patterns can be identified in vehicle range and CAFV eligibility?
+            </p>
+        </section>
+
+        <!-- 03. PROJECT OBJECTIVES -->
+        <section class="project-section">
+            <h2>Project Objectives</h2>
+
+            <ul>
+                <li>Identify leading manufacturers and popular EV models.</li>
+                <li>Explore registration patterns across geographic areas.</li>
+                <li>Examine vehicle model years and electric range.</li>
+                <li>Analyze CAFV eligibility categories.</li>
+                <li>Present findings through Python visualizations.</li>
+            </ul>
+        </section>
+
+        <!-- 04. TOOLS & TECHNOLOGIES -->
+        <section class="project-section">
+            <h2>Tools &amp; Technologies</h2>
+
+            <div class="tool-list">
+                <span class="tool-tag">Python</span>
+                <span class="tool-tag">Pandas</span>
+                <span class="tool-tag">NumPy</span>
+                <span class="tool-tag">Matplotlib</span>
+                <span class="tool-tag">Seaborn</span>
+                <span class="tool-tag">Jupyter Notebook</span>
+            </div>
+        </section>
+
+        <!-- 05. ANALYSIS WORKFLOW -->
+        <section class="project-section">
+            <h2>Analysis Workflow</h2>
+
+            <div class="content-grid">
+
+                <div class="content-card">
+                    <h3>01. Data Understanding</h3>
+                    <p>
+                        Inspected 289,564 records and 16 columns to understand
+                        vehicle, manufacturer, and registration information.
+                    </p>
+                </div>
+
+                <div class="content-card">
+                    <h3>02. Data Cleaning</h3>
+                    <p>
+                        Checked missing values and duplicates, handled
+                        missing entries, and retained the existing
+                        zero-range values.
+                    </p>
+                </div>
+
+                <div class="content-card">
+                    <h3>03. Data Preparation</h3>
+                    <p>
+                        Created a numeric VIN label and extracted latitude
+                        and longitude from vehicle location data.
+                    </p>
+                </div>
+
+                <div class="content-card">
+                    <h3>04. Exploratory Analysis</h3>
+                    <p>
+                        Examined manufacturer, model, county, model year,
+                        electric range, and CAFV eligibility distributions.
+                    </p>
+                </div>
+
+                <div class="content-card">
+                    <h3>05. Data Visualization</h3>
+                    <p>
+                        Used Matplotlib and Seaborn to create charts
+                        highlighting the main registration patterns.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 06. KEY BUSINESS FINDINGS -->
+        <section class="project-section">
+            <h2>Key Business Findings</h2>
+
+            <div class="metric-grid">
+
+                <div class="metric-card">
+                    <h3>Manufacturer</h3>
+                    <strong>118,148</strong>
+                    <p>
+                        Tesla had the highest manufacturer registration
+                        count in the dataset.
+                    </p>
+                </div>
+
+                <div class="metric-card">
+                    <h3>Popular Model</h3>
+                    <strong>62,979</strong>
+                    <p>
+                        Model Y was the most frequently registered
+                        vehicle model.
+                    </p>
+                </div>
+
+                <div class="metric-card">
+                    <h3>Geographic Distribution</h3>
+                    <strong>140,130</strong>
+                    <p>
+                        King County recorded the highest number
+                        of EV registrations.
+                    </p>
+                </div>
+
+                <div class="metric-card">
+                    <h3>Model Year</h3>
+                    <strong>60,332</strong>
+                    <p>
+                        Model year 2023 had the highest vehicle count
+                        in the dataset.
+                    </p>
+                </div>
+
+                <div class="metric-card">
+                    <h3>CAFV Eligibility</h3>
+                    <strong>65.08%</strong>
+                    <p>
+                        Most records had unknown CAFV eligibility
+                        due to unresearched battery range information.
+                    </p>
+                </div>
+
+                <div class="metric-card">
+                    <h3>Electric Range</h3>
+                    <strong>37.4 Miles</strong>
+                    <p>
+                        Overall average electric range, including
+                        188,456 records with zero range.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="content-card additional-finding">
+                <h3>Additional Findings</h3>
+                <p>
+                    Tesla Model 3 ranked second among vehicle models
+                    with 38,325 registrations. Snohomish County followed
+                    King County with 36,508 registrations. CAFV eligibility
+                    was recorded as eligible for 26.79% and not eligible
+                    due to low range for 8.13% of records.
+                </p>
+            </div>
+        </section>
+
+        <!-- 07. VISUALIZATIONS -->
+        <section class="project-section">
+            <h2>Data Visualizations</h2>
+
+            <p>
+                The visualizations explore manufacturer and model
+                distributions, geographic registrations, vehicle
+                characteristics, and CAFV eligibility.
+            </p>
+
+            <div class="ev-gallery">
+                <img src="../images/ev-visualization-1.png" alt="EV manufacturer analysis">
+                <img src="../images/ev-visualization-2.png" alt="EV model analysis">
+                <img src="../images/ev-visualization-3.png" alt="EV geographic analysis">
+                <img src="../images/ev-visualization-4.png" alt="EV range analysis">
+                <img src="../images/ev-visualization-5.png" alt="EV CAFV eligibility analysis">
+            </div>
+        </section>
+
+        <!-- 08. BUSINESS RECOMMENDATIONS -->
+        <section class="project-section">
+            <h2>Business Recommendations</h2>
+
+            <div class="content-grid">
+
+                <div class="content-card">
+                    <h3>01. Market Research</h3>
+                    <p>
+                        Use manufacturer and model registration patterns
+                        to guide further EV market research.
+                    </p>
+                </div>
+
+                <div class="content-card">
+                    <h3>02. Regional Planning</h3>
+                    <p>
+                        Examine high-registration areas such as King County
+                        when evaluating EV-related services and charging
+                        infrastructure.
+                    </p>
+                </div>
+
+                <div class="content-card">
+                    <h3>03. Data Completeness</h3>
+                    <p>
+                        Improve electric-range and CAFV eligibility
+                        information for more reliable comparisons.
+                    </p>
+                </div>
+
+                <div class="content-card">
+                    <h3>04. Further Analysis</h3>
+                    <p>
+                        Combine registration data with charging station
+                        and population information to better understand
+                        regional EV adoption patterns.
+                    </p>
+                </div>
+
+            </div>
+
+            <p class="recommendation-note">
+                These recommendations are based on observed registration
+                patterns and require additional data for further evaluation.
+            </p>
+        </section>
+
+        <!-- 09. LIMITATIONS & FUTURE ENHANCEMENTS -->
+        <section class="project-section">
+            <h2>Limitations &amp; Future Enhancements</h2>
+
+            <div class="content-grid">
+
+                <div class="content-card">
+                    <h3>Limitations</h3>
+                    <ul>
+                        <li>188,456 records contained zero Electric Range values, affecting the overall average.</li>
+                        <li>CAFV eligibility was unknown for 65.08% of records.</li>
+                        <li>Base MSRP information was unavailable.</li>
+                        <li>Median-filled location identifiers may not represent actual locations.</li>
+                    </ul>
+                </div>
+
+                <div class="content-card">
+                    <h3>Future Enhancements</h3>
+                    <ul>
+                        <li>Analyze positive electric-range values separately.</li>
+                        <li>Include more complete vehicle price information.</li>
+                        <li>Combine registration data with charging infrastructure data.</li>
+                        <li>Explore EV registration trends across time periods.</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 10. PROJECT FILES -->
+        <section class="project-section">
+            <h2>Project Files</h2>
+
+            <p>
+                Explore the Python notebook, dataset documentation,
+                cleaning log, and business insights in the project repository.
+            </p>
+
+            <div class="project-actions">
+
+                <a
+                    href="https://github.com/vijayashanthi-v45/Electric-Vehicle-Analysis"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="project-button">
+                    View GitHub Repository
+                </a>
+
+                <a
+                    href="../index.html#projects"
+                    class="project-button outline">
+                    Back to All Projects
+                </a>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="project-footer">
+        <p>© 2026 Vijaya Shanthi V. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

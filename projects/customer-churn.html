@@ -1,0 +1,359 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Churn Risk &amp; Retention Analysis | Vijaya Shanthi</title>
+    <link rel="stylesheet" href="../project-style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <nav class="project-nav">
+        <a href="../index.html" class="project-logo">Vijaya Shanthi</a>
+        <a href="../index.html#projects" class="back-link">← Back to Portfolio</a>
+    </nav>
+
+    <!-- PROJECT HEADER -->
+    <header class="project-hero">
+        <span class="project-label">PERSONAL PROJECT</span>
+
+        <h1>Customer Churn Risk &amp; Retention Analysis</h1>
+
+        <p class="project-subtitle">
+            Identifying customer groups with higher churn rates to support
+            focused retention efforts.
+        </p>
+
+        <div class="project-meta">
+            <span>MySQL</span>
+            <span>Power BI</span>
+            <span>Python</span>
+            <span>October 2026</span>
+        </div>
+    </header>
+
+    <main class="project-container">
+
+        <!-- 01. PROJECT OVERVIEW -->
+        <section class="project-section">
+            <h2>Project Overview</h2>
+
+            <p>
+                Analyzed 7,043 customer records using Python, MySQL, and Power BI
+                to identify churn patterns across contracts, services, payments,
+                and customer groups. The analysis highlights areas where
+                retention efforts could be focused.
+            </p>
+        </section>
+
+        <!-- 02. BUSINESS PROBLEM -->
+        <section class="project-section">
+            <h2>Business Problem</h2>
+
+            <p>
+                Which customer groups have higher churn rates, what patterns
+                are associated with customer loss, and where should the business
+                focus its retention efforts?
+            </p>
+        </section>
+
+        <!-- 03. PROJECT OBJECTIVES -->
+        <section class="project-section">
+            <h2>Project Objectives</h2>
+
+            <ul>
+                <li>Measure overall customer churn.</li>
+                <li>Identify customer groups with higher churn rates.</li>
+                <li>Compare churn across contracts, services, and payments.</li>
+                <li>Present findings and recommend retention strategies.</li>
+            </ul>
+        </section>
+
+        <!-- 04. TOOLS & TECHNOLOGIES -->
+        <section class="project-section">
+            <h2>Tools &amp; Technologies</h2>
+
+            <div class="tool-list">
+                <span class="tool-tag">MySQL</span>
+                <span class="tool-tag">Power BI</span>
+                <span class="tool-tag">Python</span>
+                <span class="tool-tag">Pandas</span>
+                <span class="tool-tag">Matplotlib</span>
+                <span class="tool-tag">Seaborn</span>
+                <span class="tool-tag">Jupyter Notebook</span>
+            </div>
+        </section>
+
+        <!-- 05. ANALYSIS WORKFLOW -->
+        <section class="project-section">
+            <h2>Analysis Workflow</h2>
+
+            <div class="content-grid">
+
+                <div class="content-card">
+                    <h3>01. Data Understanding</h3>
+                    <p>
+                        Examined 7,043 customer records and 21 columns to
+                        understand the dataset.
+                    </p>
+                </div>
+
+                <div class="content-card">
+                    <h3>02. Data Cleaning</h3>
+                    <p>
+                        Handled 11 blank TotalCharges values by replacing them
+                        with zero after verifying zero customer tenure.
+                        No duplicates were found.
+                    </p>
+                </div>
+
+                <div class="content-card">
+                    <h3>03. Exploratory Analysis</h3>
+                    <p>
+                        Used Python libraries to explore churn patterns
+                        across customer groups.
+                    </p>
+                </div>
+
+                <div class="content-card">
+                    <h3>04. SQL Analysis</h3>
+                    <p>
+                        Used MySQL to calculate churn rates and compare
+                        customer segments.
+                    </p>
+                </div>
+
+                <div class="content-card">
+                    <h3>05. Dashboard Development</h3>
+                    <p>
+                        Built an interactive Power BI dashboard to present
+                        key churn metrics and findings.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 06. KEY BUSINESS FINDINGS -->
+        <section class="project-section">
+            <h2>Key Business Findings</h2>
+
+            <div class="metric-grid">
+
+                <div class="metric-card">
+                    <h3>Contract Type</h3>
+                    <strong>42.71%</strong>
+                    <p>
+                        Month-to-month customers had the highest churn,
+                        compared with 11.27% for one-year and 2.83% for
+                        two-year contracts.
+                    </p>
+                </div>
+
+                <div class="metric-card">
+                    <h3>Payment Method</h3>
+                    <strong>45.29%</strong>
+                    <p>
+                        Electronic-check users had the highest churn
+                        among payment methods.
+                    </p>
+                </div>
+
+                <div class="metric-card">
+                    <h3>Internet Service</h3>
+                    <strong>41.89%</strong>
+                    <p>
+                        Fiber-optic customers had higher churn than DSL
+                        customers (18.96%).
+                    </p>
+                </div>
+
+                <div class="metric-card">
+                    <h3>Customer Tenure</h3>
+                    <strong>17.98 Months</strong>
+                    <p>
+                        Churned customers had lower average tenure than
+                        retained customers (37.57 months).
+                    </p>
+                </div>
+
+                <div class="metric-card">
+                    <h3>Support Services</h3>
+                    <strong>41.64%</strong>
+                    <p>
+                        Customers without TechSupport had higher churn
+                        than those with the service (15.17%).
+                    </p>
+                </div>
+
+                <div class="metric-card">
+                    <h3>Customer Profile</h3>
+                    <strong>41.68%</strong>
+                    <p>
+                        Senior customers had higher churn than
+                        non-senior customers (23.61%).
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="content-card additional-finding">
+                <h3>Additional Findings</h3>
+                <p>
+                    Paperless billing customers had 33.57% churn, compared
+                    with 16.33% for others. Churned customers also had
+                    higher average monthly charges (74.44 vs. 61.27).
+                </p>
+            </div>
+        </section>
+
+        <!-- 07. POWER BI DASHBOARD -->
+        <section class="project-section">
+            <h2>Power BI Dashboard</h2>
+
+            <div class="dashboard-placeholder">
+                <img
+                    src="../images/customer-churn-dashboard.png"
+                    alt="Customer Churn Risk and Retention Power BI Dashboard">
+            </div>
+
+            <p class="dashboard-caption">
+                Customer Churn Risk and Retention Power BI Dashboard
+            </p>
+
+            <p>
+                The dashboard compares overall churn and customer segments
+                across contracts, services, and payment methods.
+            </p>
+        </section>
+
+        <!-- 08. BUSINESS RECOMMENDATIONS -->
+        <section class="project-section">
+            <h2>Business Recommendations</h2>
+
+            <div class="content-grid">
+
+                <div class="content-card">
+                    <h3>01. Contract Options</h3>
+                    <p>
+                        Offer suitable longer-term contract options and
+                        retention incentives to month-to-month customers.
+                    </p>
+                </div>
+
+                <div class="content-card">
+                    <h3>02. Early Engagement</h3>
+                    <p>
+                        Strengthen onboarding and engagement during
+                        customers' early months.
+                    </p>
+                </div>
+
+                <div class="content-card">
+                    <h3>03. Payment Experience</h3>
+                    <p>
+                        Review the electronic-check payment experience
+                        and explain automatic payment options.
+                    </p>
+                </div>
+
+                <div class="content-card">
+                    <h3>04. Internet Services</h3>
+                    <p>
+                        Investigate pricing, service quality, and customer
+                        feedback among fiber-optic customers.
+                    </p>
+                </div>
+
+                <div class="content-card">
+                    <h3>05. Support Services</h3>
+                    <p>
+                        Review customer support needs and the value of
+                        technical support and security services.
+                    </p>
+                </div>
+
+            </div>
+
+            <p class="recommendation-note">
+                Recommendations are proposed based on observed patterns;
+                their impact has not been measured.
+            </p>
+        </section>
+
+        <!-- 09. LIMITATIONS & FUTURE ENHANCEMENTS -->
+        <section class="project-section">
+            <h2>Limitations &amp; Future Enhancements</h2>
+
+            <div class="content-grid">
+
+                <div class="content-card">
+                    <h3>Limitations</h3>
+                    <ul>
+                        <li>Observed patterns do not establish causes of churn.</li>
+                        <li>Customer feedback and complaint data were unavailable.</li>
+                        <li>Recommendations have not been tested.</li>
+                    </ul>
+                </div>
+
+                <div class="content-card">
+                    <h3>Future Enhancements</h3>
+                    <ul>
+                        <li>Include customer feedback and complaint data.</li>
+                        <li>Compare churn across different time periods.</li>
+                        <li>Evaluate future retention campaigns.</li>
+                        <li>Develop a customer-level churn risk report.</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 10. PROJECT FILES -->
+        <section class="project-section">
+            <h2>Project Files</h2>
+
+            <p>
+                Explore the source code, SQL analysis, documentation, and
+                Power BI dashboard in the project repository.
+            </p>
+
+            <div class="project-actions">
+
+                <a
+                    href="https://github.com/vijayashanthi-v45/Customer-Churn-Analysis"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="project-button">
+                    View GitHub Repository
+                </a>
+
+                <a
+                    href="https://github.com/vijayashanthi-v45/Customer-Churn-Analysis/blob/main/PowerBI/Customer_Churn_Analysis.pbix"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="project-button outline">
+                    View Power BI File
+                </a>
+
+                <a
+                    href="../index.html#projects"
+                    class="project-button outline">
+                    Back to All Projects
+                </a>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="project-footer">
+        <p>© 2026 Vijaya Shanthi V. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
