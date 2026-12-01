@@ -734,18 +734,22 @@ body.dark footer {
 }
 
 .project-link {
+    display: inline-block;
     color: #EA580C;
+    border: 1px solid #EA580C;
+    padding: 7px 12px;
+    border-radius: 6px;
     font-weight: 600;
-    font-size: 14px;
+    font-size: 13px;
     text-decoration: none;
     white-space: nowrap;
     flex-shrink: 0;
-    transition: color 0.3s ease;
+    transition: all 0.3s ease;
 }
 
 .project-link:hover {
-    color: #C2410C;
-    text-decoration: underline;
+    background: #EA580C;
+    color: #ffffff;
 }
 
 /* MOBILE RESPONSIVENESS */
